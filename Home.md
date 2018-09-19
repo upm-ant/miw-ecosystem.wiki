@@ -1,4 +1,4 @@
-#Welcome to the miw-ecosystem wiki!
+# Welcome to the miw-ecosystem wiki!
 
 ## Definición de Proyecto.  
 1. Idea de una cosa que se piensa hacer y para la cual se establece un modo determinado y un conjunto de medios necesarios.
